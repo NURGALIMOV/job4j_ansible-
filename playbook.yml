@@ -1,7 +1,7 @@
 ---
 - name: Install Java and Docker locally
   hosts: local
-  remote_user: vboxuser
+  remote_user: job4j
   become: yes
   become_user: root
   tasks:
